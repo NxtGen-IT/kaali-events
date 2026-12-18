@@ -1,0 +1,6 @@
+# Large source/design files not needed for the website
+*.pdf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
